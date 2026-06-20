@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BSP Drawings & Designs</title>
+<style>
+body { font-family: sans-serif; text-align: center; padding: 50px; background: #f4f4f4; }
+a { display: inline-block; padding: 20px 40px; background: #000; color: #fff; text-decoration: none; font-size: 18px; border-radius: 5px; }
+a:hover { background: #333; }
+</style>
+</head>
+<body>
+<h1>Welcome to BSP Drawings & Designs</h1>
+<p>Click the button below to share our store on Facebook:</p>
+
+<a href="https://bsp-drawings-and-designs.creator-spring.com/" id="spring-store-link">
+Visit Spring Store
+</a>
+
+<script>
+const shareButton = document.getElementById('spring-store-link');
+shareButton.addEventListener('click', function(e) {
+e.preventDefault();
+const urlToShare = encodeURIComponent('https://bsp-drawings-and-designs.creator-spring.com/');
+const title = encodeURIComponent('Check out BSP Drawings & Designs!');
+const shareUrl = https://www.facebook.com/sharer/sharer.php?u=${urlToShare}&t=${title};
+window.open(shareUrl, 'facebook-share-dialog', 'width=580,height=296');
+return false;
+});
+</script>
+</body>
+</html>
